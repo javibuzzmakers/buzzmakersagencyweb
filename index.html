@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUZZ MAKERS | La Agencia N#1 de Influencers del Motor</title>
+    <meta name="description" content="Somos la agencia número uno de representación de influencers del mundo del motor de habla hispana. La número uno. Más de 545 campañas y 300 marcas colaboradoras.">
+    <meta name="keywords" content="buzz makers, motorsport, influencers motor, marketing influencers, representacion influencers, coches, racing, petrolhead">
+    
+    <!-- Open Graph (Facebook/LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BUZZ MAKERS | La Agencia N#1 de Influencers del Motor">
+    <meta property="og:description" content="La agencia líder en representación de creadores de contenido de automoción en español. 545+ campañas y 300+ marcas.">
+    <meta property="og:url" content="https://buzzmakers-agency.com/">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BUZZ MAKERS | La Agencia N#1 de Influencers del Motor">
+    <meta name="twitter:description" content="La agencia líder en representación de creadores de contenido de automoción en español.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://buzzmakers-agency.com/wp-content/uploads/2024/08/cropped-LOGO_BUZZMAKERS-removebg-preview-32x32.png" sizes="32x32">
+    <link rel="icon" href="https://buzzmakers-agency.com/wp-content/uploads/2024/08/cropped-LOGO_BUZZMAKERS-removebg-preview-192x192.png" sizes="192x192">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css?v=7.4">
+</head>
+<body>
+    <!-- Capa de Grano/Textura Global -->
+    <div class="grain-overlay"></div>
+
+    <!-- Efecto de Fondo Neon Smoke -->
+    <div class="bg-smoke-container">
+        <div class="smoke-glow smoke-glow-1"></div>
+        <div class="smoke-glow smoke-glow-2"></div>
+        <div class="smoke-glow smoke-glow-3"></div>
+    </div>
+
+    <!-- Barra de Navegación -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-area" id="nav-logo">
+                <div class="logo-icon-wrap">
+                    <span class="logo-text-bz">BZ</span>
+                </div>
+                <div class="logo-text-wrap">
+                    <span class="logo-main">BUZZ MAKERS</span>
+                    <span class="logo-sub">AGENCY</span>
+                </div>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#hero" class="nav-link active" data-i18n="nav-home">Inicio</a>
+                <a href="#about" class="nav-link" data-i18n="nav-about">Sobre Nosotros</a>
+                <a href="#roster" class="nav-link" data-i18n="nav-roster">Influencers</a>
+                <a href="#contact" class="nav-link nav-btn-contact" data-i18n="nav-contact">Contacto</a>
+                
+                <!-- Selector de Idioma (Sleek glass toggle with flags) -->
+                <div class="lang-selector">
+                    <button class="lang-btn active" id="btn-lang-es" data-lang="es" title="Español">
+                        <svg class="flag-icon" viewBox="0 0 640 480" width="22" height="15">
+                            <rect width="640" height="480" fill="#c1272d"/>
+                            <rect width="640" height="240" y="120" fill="#fcdd09"/>
+                        </svg>
+                    </button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" id="btn-lang-en" data-lang="en" title="English">
+                        <svg class="flag-icon" viewBox="0 0 60 30" width="22" height="15">
+                            <rect width="60" height="30" fill="#012169"/>
+                            <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                            <path d="M0,0 L60,30 M60,0 L0,30" stroke="#c8102e" stroke-width="2"/>
+                            <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+                            <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6"/>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero (Fiel a la portada del dossier) -->
+        <section id="hero" class="hero-section">
+            <!-- Video de fondo premium animado por IA -->
+            <div class="hero-video-container">
+                <video id="hero-video-bg" playsinline muted autoplay>
+                    <!-- Versión móvil vertical -->
+                    <source src="hero_motorsport_intro_mobile.mp4" type="video/mp4" media="(max-width: 768px)">
+                    <!-- Versión escritorio horizontal -->
+                    <source src="hero_motorsport_intro.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="container hero-content">
+                <div class="hero-dossier-bz-badge">
+                    <div class="badge-bz-circle">BZ</div>
+                </div>
+                
+                <div class="hero-logo-row">
+                    <svg class="hero-arrow arrow-left" viewBox="0 0 40 20" width="40" height="20">
+                        <path d="M5,10 L35,10 M5,10 L15,3 M5,10 L15,17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    
+                    <div class="hero-svg-wrapper">
+                        <svg class="hero-svg-brand" viewBox="0 0 850 140" width="100%" height="auto">
+                            <defs>
+                                <filter id="neon-glow-filter" x="-50%" y="-50%" width="200%" height="200%">
+                                    <feGaussianBlur stdDeviation="4" result="blur1" />
+                                    <feGaussianBlur stdDeviation="10" result="blur2" />
+                                    <feMerge>
+                                        <feMergeNode in="blur2" />
+                                        <feMergeNode in="blur1" />
+                                        <feMergeNode in="SourceGraphic" />
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <text x="50%" y="105" text-anchor="middle" class="svg-text-glow">BUZZ MAKERS</text>
+                            <text x="50%" y="105" text-anchor="middle" class="svg-text-front">BUZZ MAKERS</text>
+                        </svg>
+                    </div>
+                    
+                    <svg class="hero-arrow arrow-right" viewBox="0 0 40 20" width="40" height="20">
+                        <path d="M35,10 L5,10 M35,10 L25,3 M35,10 L25,17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                
+                <p class="hero-brand-agency">AGENCY</p>
+                
+                <!-- Acciones del Hero -->
+                <div class="hero-actions">
+                    <a href="#roster" class="btn btn-primary" data-i18n="hero-btn-primary">Explorar Roster</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="hero-btn-secondary">Unirse a la Agencia</a>
+                </div>
+
+                <!-- Footer del Dossier integrado en Hero -->
+                <div class="hero-dossier-footer">
+                    <div class="dossier-footer-left">
+                        <svg viewBox="0 0 100 50" class="mini-crown-svg">
+                            <path d="M10,40 L25,15 L50,30 L75,15 L90,40 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="25" cy="12" r="2.5" fill="currentColor"/>
+                            <circle cx="50" cy="27" r="2.5" fill="currentColor"/>
+                            <circle cx="75" cy="12" r="2.5" fill="currentColor"/>
+                        </svg>
+                        <span class="dossier-tagline" data-i18n="dossier-tagline">The #1 Agency in the Automotive Industry</span>
+                    </div>
+                    
+                    <!-- Elementos decorativos de triángulos cian -->
+                    <div class="hero-triangles-decor">
+                        <span class="mini-triangle"></span>
+                        <span class="mini-triangle border-only"></span>
+                    </div>
+
+                    <div class="dossier-footer-right">
+                        <span class="footer-xxx-badge">XXX</span>
+                        <a href="https://buzzmakers-agency.com" target="_blank" class="footer-url-link">WWW.BUZZMAKERS-AGENCY.COM</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección About / WHAT IS BUZZMAKERS -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <!-- Caja de Encabezado estilo Dossier -->
+                <div class="dossier-header-box scroll-reveal-card">
+                    <div class="header-box-inner">
+                        <span class="box-close-x">&times;</span>
+                        <div class="box-bz-badge">BZ</div>
+                        <div class="box-divider"></div>
+                        <div class="box-agency-text">
+                            <span class="box-title">BUZZ MAKERS</span>
+                            <span class="box-subtitle">AGENCY</span>
+                            <span class="box-desc" data-i18n="box-desc">The #1 Motor Industry Talent Hub</span>
+                        </div>
+                        <div class="box-crown">
+                            <svg viewBox="0 0 100 50" width="30" height="15">
+                                <path d="M10,40 L25,15 L50,30 L75,15 L90,40 Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-main-layout">
+                    <div class="about-content-left scroll-reveal-card">
+                        <h2 class="section-title text-left" data-i18n="about-title">WHAT IS... <br><span class="text-neon-purple">BUZZMAKERS?</span></h2>
+                        <p class="about-large-text" data-i18n="about-large-text">
+                            Somos la agencia <strong>número uno</strong> de representación de influencers del mundo del motor de habla hispana. La <strong>número uno</strong>.
+                        </p>
+                        <p class="about-body-text" data-i18n="about-body-text-1">
+                            BuzzMakers Agency es tu partner especializado en el universo de la automoción. Combinamos estrategias de vanguardia con un profundo entendimiento de la cultura automotriz, asegurando que cada campaña resuene con la audiencia exacta.
+                        </p>
+                        <p class="about-body-text" data-i18n="about-body-text-2">
+                            Al aprovechar nuestra red exclusiva de influencers del motor (que abarca desde mecánicos expertos y restauradores hasta pilotos y especialistas en off-road) ofrecemos soluciones de marketing que disparan la notoriedad de marca y fidelizan al cliente.
+                        </p>
+                    </div>
+
+                    <!-- Estadísticas destacadas -->
+                    <div class="about-stats-right scroll-reveal-card">
+                        <div class="stat-card glass-card">
+                            <div class="stat-card-number">+4 <span data-i18n="stat-years">Años</span></div>
+                            <div class="stat-card-label" data-i18n="stat-label-1">Liderando el Asfalto Digital</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-card-number">545+</div>
+                            <div class="stat-card-label" data-i18n="stat-label-2">Campañas del Motor Exitosas</div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-card-number">300+</div>
+                            <div class="stat-card-label" data-i18n="stat-label-3">Marcas Colaboradoras</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tres pilares de valor -->
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <h3 class="card-title" data-i18n="about-card-title-1">Representación Eficiente</h3>
+                        <p class="card-desc" data-i18n="about-card-desc-1">Nos encargamos de contratos, logística y analíticas. El creador se enfoca en revolucionar su contenido, y las marcas obtienen informes sin fricciones.</p>
+                    </div>
+                    
+                    <div class="about-card glass-card">
+                        <h3 class="card-title" data-i18n="about-card-title-2">Marketing Estratégico</h3>
+                        <p class="card-desc" data-i18n="about-card-desc-2">No colaboramos con cualquiera. Seleccionamos creadores que encajan 100% con los códigos del motor, creando integraciones orgánicas y efectivas.</p>
+                    </div>
+                    
+                    <div class="about-card glass-card">
+                        <h3 class="card-title" data-i18n="about-card-title-3">Red de Automoción</h3>
+                        <p class="card-desc" data-i18n="about-card-desc-3">Contamos con contactos en circuitos privados de carreras, los talleres de tuning más prestigiosos y marcas líderes de recambios y herramientas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Roster -->
+        <section id="roster" class="roster-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="roster-title">EL ROSTER <span class="text-neon-purple">OFICIAL DE CREADORES</span></h2>
+                    <p class="section-subtitle" data-i18n="roster-subtitle">Haz clic en cualquier tarjeta para abrir su dossier de estadísticas interactivo y completo.</p>
+                </div>
+
+                <!-- Grid de Tarjetas de Influencers -->
+                <div class="roster-grid" id="roster-grid">
+                    <!-- Se llena con app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sponsors y Colaboradores -->
+        <section id="partners" class="partners-section">
+            <div class="container">
+                <!-- Sponsors Oficiales -->
+                <div class="sponsors-container">
+                    <h3 class="partners-sub-title" data-i18n="sponsors-title">Sponsors Oficiales</h3>
+                    <div class="sponsors-grid">
+                        <div class="sponsor-card glass-card">
+                            <img class="sponsor-logo-img carfax" src="assets/logos/carfax.png" alt="CARFAX">
+                        </div>
+                        <div class="sponsor-card glass-card">
+                            <img class="sponsor-logo-img autodoc" src="assets/logos/autodoc.png?v=2" alt="AUTODOC">
+                        </div>
+                        <div class="sponsor-card glass-card">
+                            <img class="sponsor-logo-img carly" src="assets/logos/carly.png?v=2" alt="CARLY">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="brands-container">
+                    <div class="brands-header-wrapper">
+                        <div class="header-placeholder"></div>
+                        <h3 class="partners-sub-title" data-i18n="brands-worked-title">Marcas que confían en nosotros</h3>
+                        <div class="dgt-partnership-card">
+                            <div class="dgt-card-glow"></div>
+                            <div class="dgt-card-content">
+                                <div class="dgt-card-text">
+                                    <span class="dgt-card-title" data-i18n="dgt-support-title">Apoyo Institucional</span>
+                                    <span class="dgt-card-desc" data-i18n="dgt-support-desc">Dirección General de Tráfico</span>
+                                </div>
+                                <div class="dgt-card-logo-wrap">
+                                    <img class="dgt-card-logo" src="assets/logos/DGT_TRAFICO.png" alt="DGT">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="brands-marquee-wrapper">
+                        <!-- Fila 1: Dirección Izquierda -->
+                        <div class="brands-marquee left">
+                            <div class="brands-marquee-group">
+                                <img class="partner-logo-img" src="assets/logos/activision.png" alt="Activision">
+                                <img class="partner-logo-img aliexpress" src="assets/logos/aliexpress.png" alt="AliExpress">
+                                <img class="partner-logo-img" src="assets/logos/audi.png" alt="Audi">
+                                <img class="partner-logo-img epicgames" src="assets/logos/epic%20games.png" alt="Epic Games">
+                                <img class="partner-logo-img goodyear" src="assets/logos/godd%20year.png" alt="Goodyear">
+                                <img class="partner-logo-img matutano" src="assets/logos/matutano.png" alt="Matutano">
+                                <img class="partner-logo-img" src="assets/logos/nestle.png" alt="Nestle">
+                                <img class="partner-logo-img" src="assets/logos/coches.net.png" alt="Coches.net">
+                                <img class="partner-logo-img flexicar" src="assets/logos/FLEXICAR.png" alt="Flexicar">
+                            </div>
+                            <div class="brands-marquee-group" aria-hidden="true">
+                                <img class="partner-logo-img" src="assets/logos/activision.png" alt="Activision">
+                                <img class="partner-logo-img aliexpress" src="assets/logos/aliexpress.png" alt="AliExpress">
+                                <img class="partner-logo-img" src="assets/logos/audi.png" alt="Audi">
+                                <img class="partner-logo-img epicgames" src="assets/logos/epic%20games.png" alt="Epic Games">
+                                <img class="partner-logo-img goodyear" src="assets/logos/godd%20year.png" alt="Goodyear">
+                                <img class="partner-logo-img matutano" src="assets/logos/matutano.png" alt="Matutano">
+                                <img class="partner-logo-img" src="assets/logos/nestle.png" alt="Nestle">
+                                <img class="partner-logo-img" src="assets/logos/coches.net.png" alt="Coches.net">
+                                <img class="partner-logo-img flexicar" src="assets/logos/FLEXICAR.png" alt="Flexicar">
+                            </div>
+                        </div>
+                        
+                        <!-- Fila 2: Dirección Derecha -->
+                        <div class="brands-marquee right" style="margin-top: 0.8rem;">
+                            <div class="brands-marquee-group">
+                                <img class="partner-logo-img" src="assets/logos/Allianz.svg.webp" alt="Allianz">
+                                <img class="partner-logo-img" src="assets/logos/Logo_Mapfre_2026.svg.webp" alt="Mapfre">
+                                <img class="partner-logo-img moeve" src="assets/logos/Moeve_logo.svg.webp" alt="Moeve">
+                                <img class="partner-logo-img kia" src="assets/logos/kia.jpg" alt="KIA">
+                                <img class="partner-logo-img nordvpn" src="assets/logos/nord%20vpn.png" alt="NordVPN">
+                                <img class="partner-logo-img" src="assets/logos/amazon.png" alt="Amazon">
+                                <img class="partner-logo-img europcar" src="assets/logos/EUROPCAR.png?v=2" alt="Europcar">
+                                <img class="partner-logo-img" src="assets/logos/ok%20mobility.png" alt="OK Mobility">
+                            </div>
+                            <div class="brands-marquee-group" aria-hidden="true">
+                                <img class="partner-logo-img" src="assets/logos/Allianz.svg.webp" alt="Allianz">
+                                <img class="partner-logo-img" src="assets/logos/Logo_Mapfre_2026.svg.webp" alt="Mapfre">
+                                <img class="partner-logo-img moeve" src="assets/logos/Moeve_logo.svg.webp" alt="Moeve">
+                                <img class="partner-logo-img kia" src="assets/logos/kia.jpg" alt="KIA">
+                                <img class="partner-logo-img nordvpn" src="assets/logos/nord%20vpn.png" alt="NordVPN">
+                                <img class="partner-logo-img" src="assets/logos/amazon.png" alt="Amazon">
+                                <img class="partner-logo-img europcar" src="assets/logos/EUROPCAR.png?v=2" alt="Europcar">
+                                <img class="partner-logo-img" src="assets/logos/ok%20mobility.png" alt="OK Mobility">
+                            </div>
+                        </div>
+
+                        <!-- Fila 3: Dirección Izquierda -->
+                        <div class="brands-marquee left" style="margin-top: 0.8rem;">
+                            <div class="brands-marquee-group">
+                                <img class="partner-logo-img" src="assets/logos/samsung.png" alt="Samsung">
+                                <img class="partner-logo-img shopify" src="assets/logos/shopify.webp" alt="Shopify">
+                                <img class="partner-logo-img temu" src="assets/logos/temu.png" alt="Temu">
+                                <img class="partner-logo-img" src="assets/logos/Revel_Systems_logo.svg.webp" alt="Revel">
+                                <img class="partner-logo-img tesla" src="assets/logos/Tesla_logo.png" alt="Tesla">
+                                <img class="partner-logo-img bmw" src="assets/logos/BMW.png?v=2" alt="BMW">
+                                <img class="partner-logo-img volvo" src="assets/logos/volvo.png" alt="Volvo">
+                                <img class="partner-logo-img" src="assets/logos/wd%2040.png" alt="WD-40">
+                                <img class="partner-logo-img movistar" src="assets/logos/MOVISTAR.png" alt="Movistar">
+                            </div>
+                            <div class="brands-marquee-group" aria-hidden="true">
+                                <img class="partner-logo-img" src="assets/logos/samsung.png" alt="Samsung">
+                                <img class="partner-logo-img shopify" src="assets/logos/shopify.webp" alt="Shopify">
+                                <img class="partner-logo-img temu" src="assets/logos/temu.png" alt="Temu">
+                                <img class="partner-logo-img" src="assets/logos/Revel_Systems_logo.svg.webp" alt="Revel">
+                                <img class="partner-logo-img tesla" src="assets/logos/Tesla_logo.png" alt="Tesla">
+                                <img class="partner-logo-img bmw" src="assets/logos/BMW.png?v=2" alt="BMW">
+                                <img class="partner-logo-img volvo" src="assets/logos/volvo.png" alt="Volvo">
+                                <img class="partner-logo-img" src="assets/logos/wd%2040.png" alt="WD-40">
+                                <img class="partner-logo-img movistar" src="assets/logos/MOVISTAR.png" alt="Movistar">
+                            </div>
+                        </div>
+
+                        <!-- Fila 4: Dirección Derecha -->
+                        <div class="brands-marquee right" style="margin-top: 0.8rem;">
+                            <div class="brands-marquee-group">
+                                <img class="partner-logo-img mcdonalds" src="assets/logos/mcdonalds.webp" alt="McDonalds">
+                                <img class="partner-logo-img mercedes" src="assets/logos/mercedes.jpg" alt="Mercedes">
+                                <img class="partner-logo-img realme" src="assets/logos/real%20me.jpg" alt="Realme">
+                                <img class="partner-logo-img xiaomi" src="assets/logos/xiaomi.jpg" alt="Xiaomi">
+                                <img class="partner-logo-img" src="assets/logos/plenergy.png" alt="Plenitude">
+                                <img class="partner-logo-img repsol" src="assets/logos/repsol.png?v=3" alt="Repsol">
+                                <img class="partner-logo-img sixt" src="assets/logos/SIXT.png?v=2" alt="Sixt">
+                                <img class="partner-logo-img bosch" src="assets/logos/bosch.png" alt="Bosch">
+                            </div>
+                            <div class="brands-marquee-group" aria-hidden="true">
+                                <img class="partner-logo-img mcdonalds" src="assets/logos/mcdonalds.webp" alt="McDonalds">
+                                <img class="partner-logo-img mercedes" src="assets/logos/mercedes.jpg" alt="Mercedes">
+                                <img class="partner-logo-img realme" src="assets/logos/real%20me.jpg" alt="Realme">
+                                <img class="partner-logo-img xiaomi" src="assets/logos/xiaomi.jpg" alt="Xiaomi">
+                                <img class="partner-logo-img" src="assets/logos/plenergy.png" alt="Plenitude">
+                                <img class="partner-logo-img repsol" src="assets/logos/repsol.png?v=3" alt="Repsol">
+                                <img class="partner-logo-img sixt" src="assets/logos/SIXT.png?v=2" alt="Sixt">
+                                <img class="partner-logo-img bosch" src="assets/logos/bosch.png" alt="Bosch">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Información de Contacto -->
+                    <div class="contact-info">
+                        <h2 class="section-title text-left" data-i18n="contact-title">REV UP <br>YOUR <span class="text-neon-purple">MARKETING</span></h2>
+                        <p class="contact-intro" data-i18n="contact-intro">Escríbenos para diseñar una campaña a medida con nuestros influencers o para unirte a nuestro roster exclusivo.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label" data-i18n="contact-label-1">Envíanos un correo</span>
+                                    <a href="mailto:Javi@buzzmakers-agency.com" class="detail-link">Javi@buzzmakers-agency.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label" data-i18n="contact-label-2">Llámanos</span>
+                                    <a href="tel:+34622604423" class="detail-link">+34 622 604 423</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="brand-signature">
+                            <span class="signature-xxx">XXX</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Formulario de Contacto -->
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" data-i18n="form-name-label">Nombre / Empresa</label>
+                                <input type="text" id="form-name" required placeholder="Tu nombre o empresa" data-i18n-placeholder="form-name-placeholder">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email" data-i18n="form-email-label">Correo Electrónico</label>
+                                <input type="email" id="form-email" required placeholder="tu@email.com" data-i18n-placeholder="form-email-placeholder">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-type" data-i18n="form-type-label">¿Quién eres?</label>
+                                <select id="form-type" class="custom-select">
+                                    <option value="brand" data-i18n="form-opt-brand">Soy una marca interesada en patrocinio</option>
+                                    <option value="influencer" data-i18n="form-opt-inf">Soy un creador de contenido del motor</option>
+                                    <option value="other" data-i18n="form-opt-other">Otro asunto</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message" data-i18n="form-msg-label">Mensaje</label>
+                                <textarea id="form-message" rows="5" required placeholder="Cuéntanos un poco sobre tu marca o canal..." data-i18n-placeholder="form-msg-placeholder"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" data-i18n="form-submit">Enviar Mensaje</button>
+                            <div id="form-status" class="form-status-msg"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <a href="#" class="logo-area">
+                    <div class="logo-icon-wrap">
+                        <span class="logo-text-bz">BZ</span>
+                    </div>
+                    <span class="logo-main font-outfit">BUZZ MAKERS</span>
+                </a>
+                <p class="footer-slogan">Your Gateway to Influencer Marketing Success</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#hero" data-i18n="nav-home">Inicio</a>
+                <a href="#about" data-i18n="nav-about">Sobre Nosotros</a>
+                <a href="#roster" data-i18n="nav-roster">Influencers</a>
+                <a href="#contact" data-i18n="nav-contact">Contacto</a>
+            </div>
+            
+            <div class="footer-right">
+                <div class="footer-xxx">XXX</div>
+                <p class="footer-copyright">&copy; 2026 BUZZ MAKERS Agency. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lógica de la Aplicación -->
+    <script src="app.js?v=7.4"></script>
+</body>
+</html>
